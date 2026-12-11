@@ -1,0 +1,29 @@
+3:"$Sreact.fragment"
+4:"/wadi-al-salam/_next/static/chunks/11o_egfsjtzuz.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/wadi-al-salam/_next/static/chunks/0swzp0c42idc6.js"
+c:"/wadi-al-salam/_next/static/chunks/1i86l4g90hcg3.js"
+d:"MemorialRegistry"
+e:I[72242,["$4","$b","$c"],"$d"]
+f:I[97367,["$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"page-hero wrap","children":[["$","p",null,{"className":"kicker","children":"جدار الذكرى والرحمة"}],["$","h1",null,{"children":"سجل اسم المتوفي"}],["$","p",null,{"className":"lede","children":"اكتب اسم من فقدت، وأضف صورته إن شئت، واقرأ الفاتحة على روحه وعلى أرواح جميع الأموات."}]]}],["$","section",null,{"className":"section","style":{"paddingTop":"1rem"},"id":"memorial-registry","children":["$","div",null,{"className":"wrap","children":["$","$Le",null,{"locale":"ar","copy":{"sectionKicker":"جدار الذكرى والرحمة","formTitle":"سجل اسم المتوفي","lede":"اكتب اسم من فقدت، وأضف صورته إن شئت، واقرأ الفاتحة على روحه.","name":"اسم المتوفى","namePlaceholder":"مثال: الاسم الثلاثي واللقب","relation":"صلة القرابة (اختياري)","relationPlaceholder":"مثال: والدي، جدتي، صديقي","note":"دعاء أو كلمة قصيرة (اختياري)","notePlaceholder":"اللهم ارحمه واغفر له…","photo":"صورة المتوفى (اختياري)","photoHint":"تُصغَّر الصورة على جهازك قبل الحفظ.","removePhoto":"إزالة الصورة","preview":"معاينة الصورة","submit":"أضف إلى السجل","required":"اكتب اسم المتوفى أولًا.","processing":"جارٍ تجهيز الصورة…","photoError":"تعذّر قراءة هذه الصورة. جرّب صورة أخرى.","quotaError":"امتلأت مساحة الحفظ في المتصفح. احذف بعض الإدخالات أو أضف بلا صورة.","galleryTitle":"أسماء نذكرها بالرحمة","empty":"لم تُضف أسماء بعد. كن أول من يذكر عزيزًا هنا.","added":"أُضيف في","recite":"قراءة الفاتحة","recited":"قُرئت الفاتحة","times":"مرة","remove":"حذف من جهازي","local":"على هذا الجهاز","public":"في السجل العام","github":"أو أرسل عبر GitHub للنشر الدائم للجميع","caption":"ما تضيفه هنا يُحفظ في متصفحك على هذا الجهاز فورًا ولا يُرسل إلى أي خادم. وللنشر الدائم للجميع يمكنك إرساله عبر GitHub ليُراجَع ويُضاف إلى السجل العام.","openPage":"افتح صفحة السجل كاملة","issueTitle":"إضافة اسم إلى سجل المتوفين","issueBody":"الاسم: {name}\nصلة القرابة: {relation}\nالدعاء: {note}\n\n(يمكن إرفاق الصورة هنا بسحبها إلى هذا المربع.)"}}]}]}]]}],[["$","script","script-0",{"src":"/wadi-al-salam/_next/static/chunks/1i86l4g90hcg3.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+2:[["children",{"s":"memorial","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":131104,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#164e4b"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"سجل اسم المتوفي — جدار الذكرى والرحمة"}],["$","meta","1",{"name":"description","content":"أضف اسم من فقدته وصورته، واحفظه على جهازك، واقرأ له سورة الفاتحة."}],["$","meta","2",{"name":"application-name","content":"Wadi Al-Salam"}],["$","link","3",{"rel":"canonical","href":"https://estimatedly.github.io/ar/memorial/"}],["$","link","4",{"rel":"alternate","hrefLang":"ar","href":"https://estimatedly.github.io/ar/memorial/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://estimatedly.github.io/en/memorial/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://estimatedly.github.io/ar/memorial/"}],["$","meta","7",{"property":"og:title","content":"سجل اسم المتوفي — جدار الذكرى والرحمة"}],["$","meta","8",{"property":"og:description","content":"أضف اسم من فقدته وصورته، واحفظه على جهازك، واقرأ له سورة الفاتحة."}],["$","meta","9",{"property":"og:url","content":"https://estimatedly.github.io/ar/memorial/"}],["$","meta","10",{"property":"og:site_name","content":"وادي السلام"}],["$","meta","11",{"property":"og:locale","content":"ar_IQ"}],["$","meta","12",{"property":"og:image","content":"https://estimatedly.github.io/wadi-al-salam/images/cemetery-aerial-french.jpg"}],["$","meta","13",{"property":"og:image:width","content":"1800"}],["$","meta","14",{"property":"og:image:height","content":"1063"}],["$","meta","15",{"property":"og:image:alt","content":"منظر جوي لامتداد قبور وادي السلام تتخلله طرق"}],["$","meta","16",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"سجل اسم المتوفي — جدار الذكرى والرحمة"}],["$","meta","20",{"name":"twitter:description","content":"أضف اسم من فقدته وصورته، واحفظه على جهازك، واقرأ له سورة الفاتحة."}],["$","meta","21",{"name":"twitter:image","content":"https://estimatedly.github.io/wadi-al-salam/images/cemetery-aerial-french.jpg"}],["$","link","22",{"rel":"icon","href":"/wadi-al-salam/icon.svg?icon.231syo1ld47bw.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"5VND0Eg4Cpvou94aMzpTe"}
+11:null
+19:true
+9:300
+9:C
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

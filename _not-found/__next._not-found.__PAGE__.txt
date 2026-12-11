@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/wadi-al-salam/_next/static/chunks/3-gkfb79yplgw.js"
+3:I[79520,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/wadi-al-salam/_next/static/chunks/2-ue40fbvxqhl.js"
+7:I[22016,["$2","$6"],""]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:I[27201,["$2"],"IconMark"]
+:HL["/wadi-al-salam/_next/static/chunks/2mkowmqyuygpm.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"gate","children":[["$","div",null,{"lang":"ar","dir":"rtl","style":{"padding":"3rem 1.5rem"},"children":[["$","h1",null,{"style":{"fontFamily":"var(--font-naskh), serif"},"children":"هذه الصفحة غير موجودة"}],["$","p",null,{"style":{"fontFamily":"var(--font-naskh), serif"},"children":"الرابط لا يطابق بابًا من أبواب الدليل."}],["$","$L7",null,{"href":"/ar/","children":"العودة إلى المقدمة"}]]}],["$","div",null,{"lang":"en","dir":"ltr","style":{"padding":"3rem 1.5rem"},"children":[["$","h1",null,{"style":{"fontFamily":"var(--font-serif), Georgia, serif"},"children":"This page is not here"}],["$","p",null,{"style":{"fontFamily":"var(--font-source), Georgia, serif"},"children":"The address does not match a section of the guide."}],["$","$L7",null,{"href":"/en/","children":"Back to the beginning"}]]}]]}],[["$","script","script-0",{"src":"/wadi-al-salam/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wadi-al-salam/_next/static/chunks/2mkowmqyuygpm.css","precedence":"next"}],["$","script","script-0",{"src":"/wadi-al-salam/_next/static/chunks/3-gkfb79yplgw.js","async":true}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"className":"iiuiLW_variable mkIuUG_variable HHH2lG_variable s4x_5q_variable moN50q_variable","children":["$","body",null,{"children":[["$","$L3",null,{"id":"locale-dir","strategy":"beforeInteractive","children":"(function(){try{var p=location.pathname;var en=/\\/en(\\/|$)/.test(p);var el=document.documentElement;el.lang=en?\"en\":\"ar\";el.dir=en?\"ltr\":\"rtl\";}catch(e){}})();"}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"gate","children":[["$","div",null,{"lang":"ar","dir":"rtl","style":{"padding":"3rem 1.5rem"},"children":[["$","h1",null,{"style":{"fontFamily":"var(--font-naskh), serif"},"children":"هذه الصفحة غير موجودة"}],["$","p",null,{"style":{"fontFamily":"var(--font-naskh), serif"},"children":"الرابط لا يطابق بابًا من أبواب الدليل."}],["$","$L7",null,{"href":"/ar/","children":"العودة إلى المقدمة"}]]}],["$","div",null,{"lang":"en","dir":"ltr","style":{"padding":"3rem 1.5rem"},"children":[["$","h1",null,{"style":{"fontFamily":"var(--font-serif), Georgia, serif"},"children":"This page is not here"}],["$","p",null,{"style":{"fontFamily":"var(--font-source), Georgia, serif"},"children":"The address does not match a section of the guide."}],["$","$L7",null,{"href":"/en/","children":"Back to the beginning"}]]}]]}],[]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#164e4b"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"وادي السلام | Wadi Al-Salam"}],["$","meta","1",{"name":"description","content":"A bilingual guide to Wadi Al-Salam, the great cemetery of Najaf."}],["$","meta","2",{"name":"application-name","content":"Wadi Al-Salam"}],["$","link","3",{"rel":"icon","href":"/wadi-al-salam/icon.svg?icon.231syo1ld47bw.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"fwRwAOHXin7WtS97OZ-Yy"}
+10:null
+9:300
+18:true
+9:C
+b:"$undefined"
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"

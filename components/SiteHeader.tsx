@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { localePath, otherLocale, swapLocalePath, type Locale, type PageId } from "@/lib/site";
 
-type Item = { id: PageId; label: string; group: "guide" | "visit" };
+type Item = { id: PageId; label: string; group: "guide" | "explore" | "visit" };
 
 function NavLinks({
   entries,
@@ -49,6 +49,8 @@ export function SiteHeader({
   otherLanguageName,
   guideLabel,
   visitLabel,
+  exploreLabel,
+  searchLabel,
   items,
 }: {
   locale: Locale;
@@ -60,6 +62,8 @@ export function SiteHeader({
   otherLanguageName: string;
   guideLabel: string;
   visitLabel: string;
+  exploreLabel: string;
+  searchLabel: string;
   items: Item[];
 }) {
   const pathname = usePathname() || "/";
@@ -68,6 +72,12 @@ export function SiteHeader({
   const otherHref = swapLocalePath(pathname, other);
   const guide = items.filter((item) => item.group === "guide");
   const visit = items.filter((item) => item.group === "visit");
+  const explore = items.filter((item) => item.group === "explore");
+  const groups = [
+    { key: "guide", label: guideLabel, entries: guide },
+    { key: "explore", label: exploreLabel, entries: explore },
+    { key: "visit", label: visitLabel, entries: visit },
+  ];
   const close = () => setOpen(false);
 
   return (
@@ -88,6 +98,12 @@ export function SiteHeader({
             </span>
           </Link>
           <div style={{ display: "flex", gap: "0.5rem", alignItems: "center" }}>
+            <Link className="search-toggle ui" href={localePath(locale, "search")} aria-label={searchLabel} title={searchLabel}>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
+                <path d="M15.5 15.5 21 21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+              </svg>
+            </Link>
             <Link className="lang-toggle ui" href={otherHref} hrefLang={other} lang={other}>
               <span className="sr">{languageLabel}</span>
               {otherLanguageName}
@@ -103,23 +119,21 @@ export function SiteHeader({
           </div>
         </div>
         <nav className="nav-desktop ui" aria-label={siteName}>
-          <p className="nav-label">{guideLabel}</p>
-          <NavLinks entries={guide} locale={locale} pathname={pathname} onNavigate={close} />
-          <p className="nav-label" style={{ marginTop: "0.55rem" }}>
-            {visitLabel}
-          </p>
-          <NavLinks entries={visit} locale={locale} pathname={pathname} onNavigate={close} />
+          {groups.map((group) => (
+            <div className="nav-group" key={group.key}>
+              <p className="nav-label">{group.label}</p>
+              <NavLinks entries={group.entries} locale={locale} pathname={pathname} onNavigate={close} />
+            </div>
+          ))}
         </nav>
         {open ? (
           <nav className="nav-mobile ui" aria-label={siteName}>
-            <div>
-              <p className="nav-label">{guideLabel}</p>
-              <NavLinks entries={guide} locale={locale} pathname={pathname} onNavigate={close} />
-            </div>
-            <div>
-              <p className="nav-label">{visitLabel}</p>
-              <NavLinks entries={visit} locale={locale} pathname={pathname} onNavigate={close} />
-            </div>
+            {groups.map((group) => (
+              <div key={group.key}>
+                <p className="nav-label">{group.label}</p>
+                <NavLinks entries={group.entries} locale={locale} pathname={pathname} onNavigate={close} />
+              </div>
+            ))}
           </nav>
         ) : null}
       </div>

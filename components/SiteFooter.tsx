@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Dictionary } from "@/lib/content/types";
-import { localePath, type Locale } from "@/lib/site";
+import { localePath, type Locale, type PageId } from "@/lib/site";
+
+const footerIds: PageId[] = ["articles", "timeline", "glossary", "search", "memorial", "history", "visit", "faq"];
 
 export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
@@ -11,6 +13,13 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
           <p>{dict.footer.blurb}</p>
           <p className="meta">{dict.footer.unescoNote}</p>
         </div>
+        <nav className="footer-links ui" aria-label={dict.siteName}>
+          {footerIds.map((id) => (
+            <Link key={id} href={localePath(locale, id)}>
+              {dict.nav[id]}
+            </Link>
+          ))}
+        </nav>
         <div>
           <p>
             <Link href={`${localePath(locale, "gallery")}#credits`}>{dict.footer.credits}</Link>

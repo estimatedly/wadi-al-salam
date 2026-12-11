@@ -1,5 +1,7 @@
 import { JsonLd } from "@/components/JsonLd";
+import { FaqList } from "@/components/FaqList";
 import { PageHeader } from "@/components/PageHeader";
+import { faqTopics, getUi } from "@/lib/content/ui";
 import { getDictionary } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale } from "@/lib/site";
@@ -15,10 +17,13 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
   const page = dict.pages.faq;
+  const ui = getUi(locale);
+  const allItems = [...dict.faq.items, ...ui.faq.extra];
+  const topicIds = ["about", "heritage", "visiting", "etiquette", "graves"] as const;
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: dict.faq.items.map((item) => ({
+    mainEntity: allItems.map((item) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: {
@@ -35,15 +40,18 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
       <section className="section">
         <div className="wrap-narrow">
           <p>{dict.faq.intro}</p>
-          <div className="stack" style={{ marginTop: "1rem" }}>
-            {dict.faq.items.map((item) => (
-              <details className="panel" key={item.question} style={{ padding: "0.85rem 1rem" }} open>
-                <summary className="ui" style={{ cursor: "pointer", fontSize: "1.15rem" }}>
-                  {item.question}
-                </summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
+          <div style={{ marginTop: "1rem" }}>
+            <FaqList
+              items={allItems.map((item, index) => ({ ...item, topic: faqTopics[index] ?? "about" }))}
+              topics={topicIds.map((id) => ({ id, label: ui.faq.topics[id] }))}
+              copy={{
+                label: ui.filters.searchLabel,
+                placeholder: ui.faq.searchPlaceholder,
+                all: ui.filters.all,
+                results: ui.filters.results,
+                empty: ui.filters.empty,
+              }}
+            />
           </div>
         </div>
       </section>

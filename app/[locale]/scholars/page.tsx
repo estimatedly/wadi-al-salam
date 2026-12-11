@@ -1,4 +1,6 @@
 import { PageHeader } from "@/components/PageHeader";
+import { ScholarsList } from "@/components/ScholarsList";
+import { getUi, scholarEras } from "@/lib/content/ui";
 import { getDictionary } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale } from "@/lib/site";
@@ -14,6 +16,8 @@ export default async function ScholarsPage({ params }: { params: Promise<{ local
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
   const page = dict.pages.scholars;
+  const ui = getUi(locale);
+  const eraIds = ["classical", "renewal", "modern"] as const;
 
   return (
     <article>
@@ -27,14 +31,18 @@ export default async function ScholarsPage({ params }: { params: Promise<{ local
         </div>
       </section>
       <section className="section" style={{ paddingTop: 0 }}>
-        <div className="wrap people-grid">
-          {dict.scholars.people.map((person) => (
-            <article className="person" key={person.name} style={{ padding: "1rem 1.05rem" }}>
-              <h2 style={{ fontSize: "1.55rem", margin: "0 0 0.25rem" }}>{person.name}</h2>
-              <p className="meta">{person.dates}</p>
-              <p>{person.body}</p>
-            </article>
-          ))}
+        <div className="wrap">
+          <ScholarsList
+            people={dict.scholars.people.map((person, index) => ({ ...person, era: scholarEras[index] ?? "modern" }))}
+            eras={eraIds.map((id) => ({ id, label: ui.scholars.eras[id] }))}
+            copy={{
+              label: ui.filters.searchLabel,
+              placeholder: ui.scholars.searchPlaceholder,
+              all: ui.filters.all,
+              results: ui.filters.results,
+              empty: ui.filters.empty,
+            }}
+          />
         </div>
       </section>
     </article>

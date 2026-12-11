@@ -1,6 +1,10 @@
 import Link from "next/link";
+import { FatihaBanner } from "@/components/FatihaBanner";
+import { MemorialRegistry } from "@/components/MemorialRegistry";
 import { Photo } from "@/components/Photo";
 import { getDictionary } from "@/lib/content";
+import { articleCategoryLabels, articlePath, getArticles } from "@/lib/content/articles";
+import { getUi } from "@/lib/content/ui";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale, localePath, type PageId } from "@/lib/site";
 import { notFound } from "next/navigation";
@@ -17,9 +21,23 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
   const page = dict.pages.home;
+  const ui = getUi(locale);
+  const latest = getArticles(locale).slice(0, 3);
+  const exploreIds = ["articles", "timeline", "glossary", "search", "memorial"] as const;
 
   return (
     <>
+      <FatihaBanner copy={ui.fatiha} />
+      <nav className="jump-nav wrap" aria-label={dict.siteName}>
+        <a className="jump-btn" href="#surah-fatiha">
+          <span>{ui.jump.fatiha}</span>
+          <span className="jump-arrow" aria-hidden="true">↓</span>
+        </a>
+        <a className="jump-btn" href="#memorial-registry">
+          <span>{ui.jump.memorial}</span>
+          <span className="jump-arrow" aria-hidden="true">↓</span>
+        </a>
+      </nav>
       <section className="hero">
         <Photo id="aerial" alt={dict.gallery.captions.aerial.alt} className="hero-media" priority />
         <div className="hero-shade" />
@@ -50,6 +68,18 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           ))}
         </dl>
       </div>
+      <section className="section memorial-home" id="memorial-registry">
+        <div className="wrap">
+          <p className="kicker">{ui.memorial.sectionKicker}</p>
+          <h2>{ui.memorial.formTitle}</h2>
+          <MemorialRegistry
+            locale={locale}
+            copy={ui.memorial}
+            compact
+            fullPageHref={localePath(locale, "memorial")}
+          />
+        </div>
+      </section>
       <section className="section">
         <div className="wrap">
           <p className="kicker">{dict.navGroupGuide}</p>
@@ -60,6 +90,39 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               <Link className="card" key={card.id} href={localePath(locale, card.id as PageId)}>
                 <p className="kicker">{dict.nav[card.id]}</p>
                 <p>{card.text}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <p className="kicker">{ui.nav.explore}</p>
+          <h2>{ui.home.exploreTitle}</h2>
+          <p className="lede">{ui.home.exploreLede}</p>
+          <div className="card-grid explore-grid" style={{ marginTop: "1.2rem" }}>
+            {exploreIds.map((id) => (
+              <Link className="card" key={id} href={localePath(locale, id)}>
+                <p className="kicker">{dict.nav[id]}</p>
+                <p>{ui.home.cards[id]}</p>
+              </Link>
+            ))}
+          </div>
+          <h3 style={{ marginTop: "2rem", fontSize: "1.6rem" }}>{ui.home.latestArticles}</h3>
+          <div className="article-grid compact">
+            {latest.map((a) => (
+              <Link className="article-card" key={a.slug} href={articlePath(locale, a.slug)}>
+                <Photo id={a.coverImage} alt={a.title} />
+                <div className="article-card-body">
+                  <p className="article-meta ui">
+                    <span className="badge">{articleCategoryLabels[locale][a.category]}</span>
+                    <span>
+                      {a.readingTimeMinutes} {ui.articles.minutes}
+                    </span>
+                  </p>
+                  <h3>{a.title}</h3>
+                  <p>{a.summary}</p>
+                </div>
               </Link>
             ))}
           </div>

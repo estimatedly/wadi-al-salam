@@ -30,6 +30,11 @@ export const pages = [
   { id: "fatiha", slug: "fatiha" },
   { id: "reminder", slug: "reminder" },
   { id: "faq", slug: "faq" },
+  { id: "articles", slug: "articles" },
+  { id: "timeline", slug: "timeline" },
+  { id: "glossary", slug: "glossary" },
+  { id: "search", slug: "search" },
+  { id: "memorial", slug: "memorial" },
 ] as const;
 
 export type PageId = (typeof pages)[number]["id"];

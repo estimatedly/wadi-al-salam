@@ -22,6 +22,11 @@ export const en: Dictionary = {
     fatiha: "Al-Fatiha",
     reminder: "Reminder",
     faq: "FAQ",
+    articles: "Articles",
+    timeline: "Timeline",
+    glossary: "Glossary",
+    search: "Search",
+    memorial: "Memorial",
   },
   navGroupGuide: "Guide",
   navGroupVisit: "Visit",
@@ -130,6 +135,46 @@ export const en: Dictionary = {
       kicker: "Questions",
       heading: "What people ask",
       lede: "Short answers to the points that most often get confused, with the longer account in the guide.",
+    },
+    articles: {
+      title: "Articles on Wadi Al-Salam and Najaf",
+      description:
+        "Twelve long-form articles on Wadi Al-Salam: the name, the UNESCO Tentative List file 5578, architecture, epigraphy, the Najaf hawza, scholars, funerals, visitation seasons, maqams, preservation, travel, and finding a family grave.",
+      kicker: "Reading room",
+      heading: "Articles",
+      lede: "Longer essays for readers who want more than a summary. Each one separates what is documented from what is held as tradition.",
+    },
+    timeline: {
+      title: "A historical timeline of Najaf and Wadi Al-Salam",
+      description:
+        "An era-by-era timeline of Najaf and Wadi Al-Salam, from the burial of Imam Ali in 40 AH / 661 CE to the UNESCO Tentative List submission of 24 January 2011 (reference 5578) and current preservation.",
+      kicker: "Across the centuries",
+      heading: "Historical timeline",
+      lede: "The main turning points in the life of the city and its cemetery, grouped by era. Dates are given in both Hijri and Common Era where they are established.",
+    },
+    glossary: {
+      title: "Glossary of Wadi Al-Salam and Najaf terms",
+      description:
+        "A bilingual glossary of burial, architectural, and religious terms used in Wadi Al-Salam and Najaf: sardab, hosh, lahd, qubba, shahid, talqin, maqam, sadana, hawza, and more.",
+      kicker: "Words of the place",
+      heading: "Glossary",
+      lede: "The words you will hear in Najaf around a funeral, a grave, or a shrine, with transliteration and a plain explanation.",
+    },
+    search: {
+      title: "Search the Wadi Al-Salam guide",
+      description:
+        "Search across every article, scholar, landmark, quarter, timeline event, glossary term, and question on the Wadi Al-Salam site.",
+      kicker: "Find",
+      heading: "Search the site",
+      lede: "Type a name, a place, or a word. Results come from every section of the guide, in the language you are reading.",
+    },
+    memorial: {
+      title: "Memorial registry — remember a loved one",
+      description:
+        "Add the name and photograph of someone who has passed away, keep it on your device, and recite Al-Fatiha for them.",
+      kicker: "Remembrance",
+      heading: "Memorial Registry — Remember a Loved One",
+      lede: "Write the name of someone you have lost, add a photograph if you wish, and recite Al-Fatiha for them and for all the departed.",
     },
   },
   facts: [

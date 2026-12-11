@@ -2,6 +2,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import type { Dictionary } from "@/lib/content/types";
+import { getUi } from "@/lib/content/ui";
 import { absoluteUrl, localePath, type Locale, type PageId } from "@/lib/site";
 
 const guideIds: PageId[] = [
@@ -14,7 +15,9 @@ const guideIds: PageId[] = [
   "gallery",
 ];
 
-const visitIds: PageId[] = ["sectors", "fatiha", "reminder", "faq"];
+const exploreIds: PageId[] = ["articles", "timeline", "glossary", "search"];
+
+const visitIds: PageId[] = ["sectors", "memorial", "fatiha", "reminder", "faq"];
 
 export function Shell({
   locale,
@@ -25,10 +28,15 @@ export function Shell({
   dict: Dictionary;
   children: React.ReactNode;
 }) {
-  const items = [...guideIds, ...visitIds].map((id) => ({
+  const ui = getUi(locale);
+  const items = [...guideIds, ...exploreIds, ...visitIds].map((id) => ({
     id,
     label: dict.nav[id],
-    group: guideIds.includes(id) ? ("guide" as const) : ("visit" as const),
+    group: guideIds.includes(id)
+      ? ("guide" as const)
+      : exploreIds.includes(id)
+        ? ("explore" as const)
+        : ("visit" as const),
   }));
 
   const place = {
@@ -77,6 +85,8 @@ export function Shell({
         otherLanguageName={dict.otherLanguageName}
         guideLabel={dict.navGroupGuide}
         visitLabel={dict.navGroupVisit}
+        exploreLabel={ui.nav.explore}
+        searchLabel={dict.nav.search}
         items={items}
       />
       <main id="content">{children}</main>

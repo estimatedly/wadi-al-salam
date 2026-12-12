@@ -1,4 +1,4 @@
-:HL["/wadi-al-salam/_next/static/chunks/148_eo-rb4uf9.css","style"]
+:HL["/wadi-al-salam/_next/static/chunks/1z2dfbhy_4cgc.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"6zDlfMfZHTSUHHZNMXwMh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"RbQ6AlqikDxqGNVBj5ICW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

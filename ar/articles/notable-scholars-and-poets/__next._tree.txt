@@ -1,4 +1,4 @@
-:HL["/wadi-al-salam/_next/static/chunks/148_eo-rb4uf9.css","style"]
+:HL["/wadi-al-salam/_next/static/chunks/1z2dfbhy_4cgc.css","style"]
 :HL["/wadi-al-salam/_next/static/media/1dd910b1dd15841f-s.p.2cslzs_83-cos.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wadi-al-salam/_next/static/media/25749dd09fc345e8-s.p.0ji0xjltb6ro5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/wadi-al-salam/_next/static/media/33937fdcfd95f425-s.p.24y4-vc3jpn8m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -14,4 +14,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"notable-scholars-and-poets","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"articles","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":393248,"c":"$Q2"}]]
-0:{"b":"6zDlfMfZHTSUHHZNMXwMh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"RbQ6AlqikDxqGNVBj5ICW","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

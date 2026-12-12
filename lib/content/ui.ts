@@ -74,6 +74,9 @@ export const ui = {
       unmute: "تشغيل الصوت",
       tapToPlay: "اضغط في أي مكان لبدء التلاوة",
       credit: "التلاوة: عاقب عزيز، برواية حفص عن عاصم — Wikimedia Commons (CC0)",
+      fullSurah: "السورة كاملة",
+      hideSurah: "إخفاء السورة",
+      istiadhaLabel: "الاستعاذة",
     },
     jump: { fatiha: "سورة الفاتحة", memorial: "سجل المتوفين" },
     memorial: {
@@ -169,6 +172,9 @@ export const ui = {
       unmute: "Unmute",
       tapToPlay: "Tap anywhere to start the recitation",
       credit: "Recitation: Aaqib Azeez, Hafs ʿan ʿAsim — Wikimedia Commons (CC0)",
+      fullSurah: "Full Surah",
+      hideSurah: "Hide Surah",
+      istiadhaLabel: "Isti'adha",
     },
     jump: { fatiha: "Al-Fatiha", memorial: "Memorial Registry" },
     memorial: {

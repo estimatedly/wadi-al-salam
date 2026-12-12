@@ -1263,62 +1263,205 @@ dialog::backdrop {
   justify-self: start;
 }
 
-/* ---------- Surah Al-Fatiha banner ---------- */
+/* ---------- Surah Al-Fatiha banner (compact, synced with the recitation) ---------- */
 .fatiha-banner {
+  position: relative;
   background:
     radial-gradient(circle at 50% 0%, rgba(231, 201, 138, 0.22), transparent 60%),
     linear-gradient(180deg, var(--teal-deep), var(--teal));
   color: #f7f1e6;
-  padding: 1.6rem 0 1.4rem;
+  padding: 0.5rem 0 0.55rem;
   border-bottom: 3px solid var(--gold-bright);
 }
 
 .fatiha-frame {
-  width: min(900px, calc(100% - 2rem));
+  position: relative;
+  width: min(1040px, calc(100% - 1.5rem));
   margin-inline: auto;
   text-align: center;
   border: 1px solid rgba(231, 201, 138, 0.45);
-  border-radius: 1.4rem;
-  padding: 1.2rem 1rem 1rem;
-  box-shadow: inset 0 0 0 6px rgba(231, 201, 138, 0.08);
+  border-radius: 1rem;
+  padding: 0.45rem 0.9rem 0.5rem;
+  box-shadow: inset 0 0 0 4px rgba(231, 201, 138, 0.08);
+}
+
+.fatiha-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem 0.8rem;
+  flex-wrap: wrap;
+}
+
+.fatiha-titles {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.6rem;
+  min-width: 0;
 }
 
 .fatiha-dedication {
   font-family: var(--font-naskh), serif;
-  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
   color: #e7c98a;
   margin: 0;
   font-weight: 600;
-  line-height: 1.6;
-}
-
-.fatiha-sub {
-  margin: 0.1rem 0 0;
-  color: rgba(247, 241, 230, 0.82);
-  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .fatiha-name {
   display: inline-block;
-  margin: 0.8rem 0 0.2rem;
-  padding: 0.1rem 1.4rem;
+  margin: 0;
+  padding: 0 0.7rem;
   font-family: var(--font-naskh), serif;
-  font-size: 1.15rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
   color: var(--teal-deep);
   background: linear-gradient(90deg, #c6a56a, #e7c98a, #c6a56a);
   border-radius: 999px;
 }
 
+.fatiha-sub {
+  margin: 0;
+  color: rgba(247, 241, 230, 0.78);
+  font-size: 0.8rem;
+}
+
+html[lang="ar"] .fatiha-sub,
+[dir="rtl"] .fatiha-sub {
+  display: none;
+}
+
+.fatiha-controls {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+  align-items: center;
+  margin-inline-start: auto;
+}
+
+.fatiha-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 2.4rem;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid #e7c98a;
+  background: #e7c98a;
+  color: var(--teal-deep);
+  cursor: pointer;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.fatiha-btn.fatiha-icon {
+  width: 2.4rem;
+  min-width: 2.4rem;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.fatiha-btn.quiet {
+  background: transparent;
+  color: #f7f1e6;
+}
+
+.fatiha-toggle {
+  min-height: 2.4rem;
+  padding: 0.2rem 0.8rem;
+  font-size: 0.84rem;
+}
+
+.fatiha-current {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.6rem;
+  margin: 0.25rem 0 0.1rem;
+  min-height: 2.6rem;
+  font-family: var(--font-naskh), "Noto Naskh Arabic", serif;
+  font-size: clamp(1.3rem, 3vw, 1.85rem);
+  line-height: 1.7;
+  color: #fbf7f1;
+}
+
+.fatiha-current-text {
+  animation: fatiha-fade 0.45s ease both;
+}
+
+@keyframes fatiha-fade {
+  from {
+    opacity: 0;
+    transform: translateY(0.2rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fatiha-indicator {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.9rem;
+  height: 1.9rem;
+  padding: 0 0.35rem;
+  font-size: 0.85rem;
+  border: 1.5px solid #e7c98a;
+  border-radius: 999px;
+  color: #e7c98a;
+  line-height: 1;
+}
+
+.fatiha-count {
+  font-family: var(--font-tajawal), var(--font-outfit), sans-serif;
+  font-size: 0.75rem;
+  color: rgba(231, 201, 138, 0.8);
+  letter-spacing: 0.04em;
+}
+
+.fatiha-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: rgba(247, 241, 230, 0.8);
+}
+
+.fatiha-full {
+  margin-top: 0.4rem;
+  padding-top: 0.3rem;
+  border-top: 1px solid rgba(231, 201, 138, 0.3);
+  animation: fatiha-fade 0.3s ease both;
+}
+
+.fatiha-full[hidden] {
+  display: none;
+}
+
 .fatiha-text {
   font-family: var(--font-naskh), "Noto Naskh Arabic", serif;
-  font-size: clamp(1.45rem, 3.6vw, 2.15rem);
-  line-height: 2.35;
-  margin: 0.6rem 0 0.4rem;
-  color: #fbf7f1;
+  font-size: clamp(1.2rem, 2.8vw, 1.65rem);
+  line-height: 2.1;
+  margin: 0.2rem 0 0.2rem;
+  color: rgba(251, 247, 241, 0.82);
 }
 
 .fatiha-verse {
   white-space: normal;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.fatiha-verse.is-active {
+  color: #ffe2a3;
+  text-shadow: 0 0 16px rgba(231, 201, 138, 0.6);
+  background: rgba(231, 201, 138, 0.14);
+  border-radius: 0.6rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0 0.25rem;
 }
 
 .ayah-mark {
@@ -1335,43 +1478,65 @@ dialog::backdrop {
   line-height: 1;
 }
 
-.fatiha-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: center;
-  align-items: center;
-  margin-top: 0.4rem;
-}
-
-.fatiha-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  min-height: 2.6rem;
-  padding: 0.35rem 1rem;
-  border-radius: 999px;
-  border: 1px solid #e7c98a;
-  background: #e7c98a;
-  color: var(--teal-deep);
-  cursor: pointer;
-  font-size: 0.95rem;
-}
-
-.fatiha-btn.quiet {
-  background: transparent;
-  color: #f7f1e6;
-}
-
-.fatiha-hint {
-  font-size: 0.88rem;
-  color: rgba(247, 241, 230, 0.85);
-}
-
 .fatiha-credit {
-  margin: 0.6rem 0 0;
-  font-size: 0.75rem;
+  margin: 0.3rem 0 0.1rem;
+  font-size: 0.72rem;
   color: rgba(247, 241, 230, 0.6);
+}
+
+.fatiha-progress {
+  position: absolute;
+  inset-inline: 1rem;
+  bottom: 0;
+  height: 2px;
+  background: rgba(231, 201, 138, 0.18);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.fatiha-progress span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #e7c98a;
+}
+
+@media (max-width: 640px) {
+  .fatiha-banner {
+    padding: 0.4rem 0 0.45rem;
+  }
+  .fatiha-frame {
+    padding: 0.4rem 0.6rem 0.45rem;
+  }
+  .fatiha-head {
+    justify-content: center;
+  }
+  .fatiha-titles {
+    justify-content: center;
+    width: 100%;
+  }
+  .fatiha-controls {
+    margin-inline-start: 0;
+  }
+  .fatiha-btn.fatiha-icon {
+    width: 2.6rem;
+    min-width: 2.6rem;
+    min-height: 2.6rem;
+  }
+  .fatiha-toggle {
+    min-height: 2.6rem;
+  }
+  .fatiha-current {
+    min-height: 2.4rem;
+    font-size: clamp(1.2rem, 5.2vw, 1.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fatiha-current-text,
+  .fatiha-full {
+    animation: none;
+  }
 }
 
 /* ---------- Jump buttons ---------- */

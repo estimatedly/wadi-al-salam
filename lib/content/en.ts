@@ -820,7 +820,7 @@ export const en: Dictionary = {
     searchPlaceholder: "Search for a maqam, a quarter, or a street",
     all: "All",
     results: "places",
-    empty: "Nothing matched. Try “Hud”, “shrine”, or “north”.",
+    empty: "Nothing matched in the list. Try “Hud”, “shrine”, or “north”, or paste coordinates.",
     directions: "Directions in Google Maps",
     approximate: "The point is approximate, to help a visitor. It is not a surveyed coordinate.",
     mapLabel: "Map of Wadi Al-Salam",

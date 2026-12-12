@@ -1,7 +1,8 @@
 import { PageHeader } from "@/components/PageHeader";
 import { SectorsExplorer } from "@/components/SectorsExplorer";
 import { getDictionary } from "@/lib/content";
-import { directionsUrl, placePoints } from "@/lib/places";
+import { getUi } from "@/lib/content/ui";
+import { directionsUrl, placeKeywords, placePoints } from "@/lib/places";
 import { pageMetadata } from "@/lib/seo";
 import { isLocale } from "@/lib/site";
 import { notFound } from "next/navigation";
@@ -22,6 +23,7 @@ export default async function SectorsPage({ params }: { params: Promise<{ locale
       id: point.id,
       name: copy.name,
       summary: copy.summary,
+      keywords: placeKeywords[point.id],
       detail: copy.detail,
       category: point.category,
       categoryLabel: dict.sectors.categories[point.category],
@@ -43,6 +45,8 @@ export default async function SectorsPage({ params }: { params: Promise<{ locale
         <div className="wrap" style={{ marginTop: "1.3rem" }}>
           <SectorsExplorer
             places={places}
+            tools={getUi(locale).sectorsMap}
+            locale={locale}
             copy={{
               searchLabel: dict.sectors.searchLabel,
               searchPlaceholder: dict.sectors.searchPlaceholder,

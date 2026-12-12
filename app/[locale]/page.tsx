@@ -38,6 +38,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <span className="jump-arrow" aria-hidden="true">↓</span>
         </a>
       </nav>
+      <p className="map-teaser">
+        <Link href={localePath(locale, "sectors")}>
+          <span aria-hidden="true">◎</span> {ui.sectorsMap.teaser} <span aria-hidden="true" className="map-teaser-arrow">→</span>
+        </Link>
+      </p>
       <section className="hero">
         <Photo id="aerial" alt={dict.gallery.captions.aerial.alt} className="hero-media" priority />
         <div className="hero-shade" />
